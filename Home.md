@@ -2,5 +2,8 @@ I just spent a few hours generalizing this from what I originally wrote for work
 
 It does a few cool things:
 * Configures IP address on the Windows virtual machines at startup
-* (soon) Checks what VMs are not configured for vSphere replication at the production site
+* Checks what VMs are not configured for vSphere replication at the production site
+* Has a function to install the "Glue Script" inside the VM
+
+The glue script has only been tested on Windows 2008R2+ with PoiwerShell 5 and WMF 5.1, but you could write glue scripts in bash for Linux guest operating systems.
 
